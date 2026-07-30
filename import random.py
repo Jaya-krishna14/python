@@ -1,7 +1,11 @@
-a=[[1,2,3],
-   [4,5,6],
-   [7,8,9]]
-trace=0
-for i in range(3):
-    trace+=a[i][i]
-    print("trace:",trace)
+n=int(input())
+rev=0
+temp=n
+while n!=0:
+    rem = n%10
+    rev=rev*10+rem
+    n=n//10
+if temp==rev:
+        print("palindram")
+else:
+        print("not palindram")
